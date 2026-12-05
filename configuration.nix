@@ -153,6 +153,10 @@
       name = "Nordzy-catppuccin-mocha-lavender";
     };
   };
+  
+  # --- Grub theme -----------------------------------------------------------
+
+  boot.loader.grub.theme = "${inputs.tokyo-night-grub}/tokyo-night";
 
   # --- Programs -------------------------------------------------------------
   programs.fish.enable = true;
