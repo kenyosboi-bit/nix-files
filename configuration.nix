@@ -130,7 +130,7 @@
     ];
   };
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [ "nix-command" "flakes" "run" ];
 
   # --- Desktop: compositor and login screen ---------------------------------
   environment.etc."noctalia-greeter/cafe-at-night_00_3840x2160.png".source =
@@ -185,6 +185,7 @@
     ripgrep
     fd
     flatpak
+    efibootmgr
 
     # Desktop apps
     kitty
