@@ -133,20 +133,12 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # --- Desktop: compositor and login screen ---------------------------------
-  environment.etc."noctalia-greeter/cafe-at-night_00_3840x2160.png".source =
-    ./wallpapers/cafe-at-night_00_3840x2160.png;
 
   services.displayManager.noctalia-greeter = {
     enable = true;
     settings = {
       cursor.size = 24;
       keyboard.layout = "us";
-      appearance.wallpaper = {
-        path = "/etc/noctalia-greeter/cafe-at-night_00_3840x2160.png";
-        fill_mode = "fit";
-        blur = 0.15;
-        tint = 0.0;
-      };
     };
     cursorTheme = {
       package = pkgs.nordzy-cursor-theme;
