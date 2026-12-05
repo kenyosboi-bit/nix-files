@@ -74,8 +74,25 @@
       "inputs": {
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
+        "tokyo-night-grub": "tokyo-night-grub",
         "umbriel": "umbriel",
         "zen-browser": "zen-browser"
+      }
+    },
+    "tokyo-night-grub": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1682173691,
+        "narHash": "sha256-l+H3cpxFn3MWvarTJvxXzTA+CwX0SwvP+/EnU8tDUEk=",
+        "owner": "mino29",
+        "repo": "tokyo-night-grub",
+        "rev": "e2b2cfd77f0195fffa93b36959f9b970ca7a1307",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mino29",
+        "repo": "tokyo-night-grub",
+        "type": "github"
       }
     },
     "umbriel": {
