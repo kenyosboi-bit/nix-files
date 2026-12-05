@@ -130,7 +130,7 @@
     ];
   };
 
-  nix.settings.experimental-features = [ "nix-command" "flakes" "run" ];
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # --- Desktop: compositor and login screen ---------------------------------
   environment.etc."noctalia-greeter/cafe-at-night_00_3840x2160.png".source =
