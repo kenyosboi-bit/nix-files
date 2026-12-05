@@ -189,7 +189,7 @@
     vesktop
     obs-studio
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    librewolf
 
     # Cursor
     nordzy-cursor-theme
