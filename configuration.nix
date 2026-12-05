@@ -142,7 +142,7 @@
     };
     cursorTheme = {
       package = pkgs.nordzy-cursor-theme;
-      name = "Nordzy-catppuccin-mocha-lavender";
+      name = "Nordzy-cursors";
     };
   };
   
@@ -224,7 +224,7 @@
   # --- Environment variables ------------------------------------------------
   environment.sessionVariables = {
     # cursor
-    XCURSOR_THEME = "Nordzy-catppuccin-mocha-lavender";
+    XCURSOR_THEME = "Nordzy-cursors";
     XCURSOR_SIZE = "24";
 
     # rust
