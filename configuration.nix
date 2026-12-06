@@ -190,16 +190,17 @@
     obs-studio
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    yazi
 
     # Cursor
     nordzy-cursor-theme
 
-    # Build tools and Neovim treesitter
+    # Build nd vim
     gcc
     gnumake
     tree-sitter
 
-    # Rust development
+    # Rust
     rustc
     cargo
     clippy
