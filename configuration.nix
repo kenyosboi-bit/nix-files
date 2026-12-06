@@ -189,7 +189,7 @@
     vesktop
     obs-studio
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-    librewolf
+    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Cursor
     nordzy-cursor-theme
@@ -216,9 +216,9 @@
   # --- Default applications -------------------------------------------------
   xdg.mime.defaultApplications = {
     "inode/directory" = "thunar.desktop";
-    "text/html" = "librewolf.desktop";
-    "x-scheme-handler/http" = "librewolf.desktop";
-    "x-scheme-handler/https" = "librewolf.desktop";
+    "text/html" = "zen-beta.desktop";
+    "x-scheme-handler/http" = "zen-beta.desktop";
+    "x-scheme-handler/https" = "zen-beta.desktop";
   };
 
   # --- Environment variables ------------------------------------------------
